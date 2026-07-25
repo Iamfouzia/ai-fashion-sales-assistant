@@ -17,6 +17,7 @@ app.use("/api/products", require("./routes/productRoutes"));
 app.use("/api/customers", require("./routes/customerRoutes"));
 app.use("/api/orders", require("./routes/orderRoutes"));
 app.use("/api/chat", require("./routes/chatRoutes"));
+app.use("/api/stats", require("./routes/statsRoutes"));
 
 app.get("/", (req, res) => {
   res.send("Backend is running");
